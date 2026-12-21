@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicPulse | Report. Route. Resolve.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🏙️ CivicPulse</div>
+        <span>Report. Route. Resolve.</span>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <p class="tag">SMARTER CITIES START HERE</p>
+            <h1>Make Your City<br><span>Better Together.</span></h1>
+            <p>Report civic issues, track complaints and help build a cleaner, safer city.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="total">0</h2>
+                <p>Total Reports</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="pending">0</h2>
+                <p>Pending</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="resolved">0</h2>
+                <p>Resolved</p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>📢 Report a Civic Issue</h2>
+            <p>Help us identify problems in your neighbourhood.</p>
+
+            <form id="reportForm">
+                <label>Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label>Issue Category</label>
+                <select id="category" required>
+                    <option value="">Select an issue</option>
+                    <option>Pothole</option>
+                    <option>Garbage Accumulation</option>
+                    <option>Broken Streetlight</option>
+                    <option>Water Leakage</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Location</label>
+                <input type="text" id="location" placeholder="Enter area or landmark" required>
+
+                <label>Describe the Issue</label>
+                <textarea id="description" placeholder="Explain the problem..." required></textarea>
+
+                <label>Severity</label>
+                <select id="severity" required>
+                    <option value="">Select severity</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="submit">Submit Complaint →</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="reports-section">
+            <h2>Recent Complaints</h2>
+            <div id="reportList">
+                <p>No complaints reported yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CivicPulse | Team Challengers</p>
+        <p>Every Complaint Matters. Every City Deserves Better.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
